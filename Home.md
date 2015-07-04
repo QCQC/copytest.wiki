@@ -1,1 +1,1 @@
-Welcome to the copytest wiki!
+This Wiki describes how to edit this site. 
