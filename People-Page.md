@@ -1,4 +1,4 @@
-## Editing the Persons Page:
+## Editing the People Page:
 
 If adding a person with a role category not listed on the site already, you must add the role to the _config.yml file adding both a key and the display name as in this example of creating the alumni role: 
 
