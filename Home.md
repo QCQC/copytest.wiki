@@ -1,1 +1,1 @@
-This Wiki describes how to edit this site. 
+Select a page on the right to view information regarding how to edit the content.
